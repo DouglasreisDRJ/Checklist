@@ -1,0 +1,35 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Produto",
+      "price": 100,
+      "createdAt": "2026-02-20T14:09:31.893Z"
+    },
+    {
+      "id": 2,
+      "name": "Notebook",
+      "price": 2500,
+      "createdAt": "2026-02-20T14:18:09.938Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "status": "FINALIZADO",
+      "items": [
+        {
+          "productId": 1,
+          "name": "Produto",
+          "price": 100,
+          "quantity": 1
+        }
+      ],
+      "total": 100,
+      "createdAt": "2026-02-20T14:09:31.893Z",
+      "finalizedAt": "2026-02-20T14:09:31.899Z"
+    }
+  ],
+  "nextOrderId": 2,
+  "nextProductId": 3
+}
